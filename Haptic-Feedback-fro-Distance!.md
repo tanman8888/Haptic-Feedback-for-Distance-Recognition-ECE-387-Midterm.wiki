@@ -1,4 +1,4 @@
-******### **Welcome to the Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm wiki!
+**Welcome to the Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm wiki!**
 
 I've integrated an HC-SR04 ultrasonic sensor with Sparkfun DRV2605L haptic driver.
 
