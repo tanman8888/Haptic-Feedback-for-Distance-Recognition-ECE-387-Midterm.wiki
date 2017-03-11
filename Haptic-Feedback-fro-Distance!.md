@@ -16,12 +16,17 @@ There are many different ways to incorporate haptics in a project, but I ended u
       vibration patterns of your own. You are able to use their waveforms in this mode as well. Please note that the
       enable pin needs to be connected to the VCC and the trigger pin needs to be connected to your Arduino's output
       pin.
+
 3) 0x02: get out of standby + External Trigger (level triggered)
+
+       -This
 
 4) 0x03: get out of standby + PWM input and analog output
 
       -This is the mode that is used to drive the haptic motor with PWM. PWM stands for pulse width modulation and it is a
-       great way to create strong waveforms. 
+       great way to create strong waveforms. You basically have an analog intensity pin as the enable and a digital pin 
+       for the trigger. Varying combinations of delays and different analog values can allow you to create your own
+       waveforms. These tend to be much stronger than the 0x01 and 0x02 modes.
 
 5) 0x04: use Audio to Vibe
 
@@ -29,6 +34,8 @@ There are many different ways to incorporate haptics in a project, but I ended u
        in the arduino library that basically does all of the conversions.
 
 6) 0x05: use real time playback
+    
+      -This
 
 7) 0x06: perform a diagnostic - result stored in diagnostic bit in register 0x00
 
@@ -37,7 +44,7 @@ There are many different ways to incorporate haptics in a project, but I ended u
 
 8) 0x07: run auto calibration.
 
-       -This calibrates the 
+       -This calibrates the motor to ensure the best state for it to start.
 
 **Please note that when you switch between modes, you will need to unplug your power supply to the driver. You could also run the auto calibration mode, but it's faster to disconnect the power. This is needed because the mass in the motor may get stuck in a certain position with the new current if it doesn't return to it's resting state. This may only be a problem with LRA, since I haven't worked with ERM.**
 
