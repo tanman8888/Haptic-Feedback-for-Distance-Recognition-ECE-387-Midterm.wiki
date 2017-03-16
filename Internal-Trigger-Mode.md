@@ -14,12 +14,10 @@ My code can be found at: https://github.com/tanman8888/Haptic-Feedback-for-Dista
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
 
 Lines 4-7
-```  pinMode(out,OUTPUT);
-  Serial.begin(9600);
-  HMD.Mode(0x00); //get out of standby and use internal trigger (using GO command)
-  HMD.MotorSelect(0x0A); //This selects the type of motor that you are using. specific to the type of ERM that I used
-  HMD.Library(6); //This selects the library that is used for the motor that your using. change to 7 for ERM motors 
-  HMD.begin(); // Initiates the chip
+```#include <Sparkfun_DRV2605L.h>
+#include <Wire.h>
+#include <Ultrasonic.h>
+SFE_HMD_DRV2605L HMD;     //Is needed for the haptic driver's library
 ```
 
    -This is needed to include the haptic driver's and the ultrasonic sensor's libraries
@@ -27,26 +25,103 @@ Lines 4-7
    -The wire is needed to bus the back EMF back to the driver to ensure that the motor is operating correctly
 
 Line 9
+```Ultrasonic Ultrasonic(12, 13);
+```
 
    -Declares the pin that will be used for the trigger and echo pins of the ultrasonic sensor
 
 Lines 10-11
-
+```int distance=0;
+int average=0;
+```
    -Declares variables that I used to calculate the distance. (I ended up throwing out the average method for 
     calculating the distance, but its very simple. Start a for loop to add the values from the sensor
 
-Line 16
-
+Line 15
+```
+HMD.Mode(0x00); //get out of standby and use internal trigger (using GO command)
+```
    -This is used to declare which type of mode you want the driver to run on
 
-Line 17
+Line 16
+```HMD.MotorSelect(0x0A); //This selects the type of motor that you are using. specific to the type of ERM that I used
+```
    
    -This indicates the motor that you will be using. It can be found through the calibration mode.
 
-Line 18
+Line 17
+```
+HMD.Library(6); //This selects the library that is used for the motor that your using. change to 7 for ERM motors
+```
 
   - This selects the library that you will use for your type of motor. ie LRA or ERM
 
-Line 19
+Line 18
+```
+HMD.begin(); // Initiates the chip
+```
 
-   - This 
+   - This initializes the chip
+
+Line 23
+```
+ distance=Ultrasonic.distanceRead();    //Reads the distance from the ultrasonic sensor to an object. D=(time*speed of light)/2
+``
+
+   - This calculates the distance from the sensor in cm. The equation that is going on behind the scenes above.
+
+Lines 24-46
+```
+if(distance<=15&&distance>10){
+  HMD.Waveform(100,42);   //This lines up a waveform
+  HMD.go();               // This drives the waveforsm that were lined up
+  delay(50);              // Meant to hold the vibration for a certain time period
+  HMD.stop();             // This stops driving the motor
+  delay(50);              // this holds the steady state before there is another waveform driven
+ }
+ else if(distance<=10&&distance>5){
+  HMD.Waveform(41,50);
+  HMD.go();
+  delay(30);
+  HMD.stop();
+  delay(30);
+ }
+ else if(distance<=5&&distance>0){
+  HMD.Waveform(40,40);
+  HMD.go();
+  delay(10);
+  HMD.stop();
+  delay(10);
+ }
+ else
+ HMD.stop();
+```
+
+   - This is what distinguishes between the different waveforms and the corresponding 
+     distance. HMD.Waveform(waveform, sequence) will line up the waveform that you 
+     desire and the sequence at which it will drive. Page 60 on the data sheet 
+     provides a table of the different waveforms and what they feel like. I have 
+     provided this link at the bottom of the page. I found that braking and over driving
+     motor with the .stop() and .go() functions wiht just the right amount of delay will
+     make the haptics more recognizable to the user. The stop call in each if statement
+     could be ommited from the code, but the haptics will be less recognizable.
+
+Lines 48-56
+```
+ Serial.print(distance);
+ if(distance<=15&&distance>10)
+ Serial.println("Vibrate");
+ else if(distance<=10&&distance>5)
+ Serial.println("Vibrate!");
+ else if(distance<=5&&distance>0)
+ Serial.println("VIBRATE!!");
+ else
+ Serial.println();
+```
+
+   -This was used to print to the serial port the distances that are measured and 
+    whether or not the motor should be driving.
+
+
+
+Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
