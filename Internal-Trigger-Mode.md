@@ -1,5 +1,7 @@
 This is my project using 0x00: get out of standby and use internal trigger (using GO command) mode.
 
+Link to video demonstration:  https://www.youtube.com/watch?v=tvPiTj8DIzg
+
 If you want to work purely with the waveforms that are pre-loaded on the haptic driver, then you will want to use this mode. It is very simple to work with this mode once you know how to call the functions correctly and how to wire it up.
 
 ![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/internaltirgger_bb.png)
@@ -123,4 +125,3 @@ Lines 48-56
    -This was used to print to the serial port the distances that are measured and 
     whether or not the motor should be driving.
 
-Link to video demonstration:  https://www.youtube.com/watch?v=tvPiTj8DIzg
