@@ -74,7 +74,6 @@ Line 23
 ```
  distance=Ultrasonic.distanceRead();    //Reads the distance from the ultrasonic sensor to an object. D=(time*speed of light)/2
 ``
-
    - This calculates the distance from the sensor in cm. The equation that is going on behind the scenes above.
 
 Lines 24-46
