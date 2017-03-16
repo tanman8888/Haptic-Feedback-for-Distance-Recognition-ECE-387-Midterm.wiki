@@ -123,6 +123,4 @@ Lines 48-56
    -This was used to print to the serial port the distances that are measured and 
     whether or not the motor should be driving.
 
-
-
-
+Link to video demonstration:  https://www.youtube.com/watch?v=tvPiTj8DIzg
