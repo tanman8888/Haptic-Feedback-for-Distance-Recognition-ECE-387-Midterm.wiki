@@ -125,3 +125,4 @@ Lines 48-56
    -This was used to print to the serial port the distances that are measured and 
     whether or not the motor should be driving.
 
+I created a revision of this script to provide more meaningful feedback:https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/myProject/revisionsToInternalTriggerMode
