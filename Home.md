@@ -44,6 +44,18 @@ For this project you will need:
 
    -$1.50
 
+8) Solder wick
+
+  -https://www.sparkfun.com/products/9325
+
+  -$7.95
+
+9) Soldering iron
+
+  -https://www.sparkfun.com/products/9507
+
+  -$9.95
+
 Required Skills:
 
 1) Basic coding knowledge.
