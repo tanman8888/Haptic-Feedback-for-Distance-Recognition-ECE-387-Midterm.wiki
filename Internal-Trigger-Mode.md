@@ -124,5 +124,5 @@ Lines 48-56
     whether or not the motor should be driving.
 
 
-Link to video demonstration:  https://www.youtube.com/watch?v=tvPiTj8DIzg
+
 
