@@ -12,7 +12,7 @@ My code can be found at: https://github.com/tanman8888/Haptic-Feedback-for-Dista
 
 **Code Breakdown**
 
-** I have provided some basic notes to help with understanding the call functions in the link below:**
+**I have provided some basic notes to help with understanding the call functions in the link below:**
 
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
 
