@@ -1,5 +1,7 @@
 ![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/having%20some%20fun.png)
 
+Link to a video demo: https://www.youtube.com/watch?v=R19BP-lYmb8&feature=youtu.be
+
 This is simply integrating multiple components the make the project more of an actual embedded system.
 Once I understood how to work with both the haptic driver and also the ultrasonic sensor, it was 
 apparent that it would be easy to beef the project up. It may seem like a lot, but the biggest 
