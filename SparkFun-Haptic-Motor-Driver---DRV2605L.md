@@ -3,7 +3,9 @@
 I decided to use this particular haptic driver because it offered a lot of cool features that are easy to work with, once
 you know what is going on with the code. There is also some documentation that was offered through the vendor that was slightly helpful. The examples that are given really don't provide enough detail as to what is going on and how to work with it. They are really only applicable to their proposed project. Figuring out how to correctly set up the driver for a specific use had became a struggle because there wasn't any detailed explanations of how it works. Therefore, I hope to debunk this through this wiki.
 
-First you will need to figure out what type of motor you will be using. I decided to go with an LRA because of their compact size. In order to 
+First you will need to download the DRV2605L library for your micro-controller. 
+
+Second you will need to figure out what type of motor you will be using. This driver is compatable with both LRAs and ERMs. I decided to go with an LRA because of their compact size. You have to specify in your code what type of motor you are using because they operate differently. 
  
 This haptic driver offers 8 different modes that it can run on:
 
