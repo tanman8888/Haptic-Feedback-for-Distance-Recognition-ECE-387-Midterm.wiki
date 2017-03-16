@@ -17,7 +17,8 @@ My code can be found at: https://github.com/tanman8888/Haptic-Feedback-for-Dista
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
 
 Lines 4-7
-```#include <Sparkfun_DRV2605L.h>
+```
+#include <Sparkfun_DRV2605L.h>
 #include <Wire.h>
 #include <Ultrasonic.h>
 SFE_HMD_DRV2605L HMD;     //Is needed for the haptic driver's library
@@ -28,13 +29,15 @@ SFE_HMD_DRV2605L HMD;     //Is needed for the haptic driver's library
    -The wire is needed to bus the back EMF back to the driver to ensure that the motor is operating correctly
 
 Line 9
-```Ultrasonic Ultrasonic(12, 13);
+```
+Ultrasonic Ultrasonic(12, 13);
 ```
 
    -Declares the pin that will be used for the trigger and echo pins of the ultrasonic sensor
 
 Lines 10-11
-```int distance=0;
+```
+int distance=0;
 int average=0;
 ```
    -Declares variables that I used to calculate the distance. (I ended up throwing out the average method for 
@@ -47,7 +50,8 @@ HMD.Mode(0x00); //get out of standby and use internal trigger (using GO command)
    -This is used to declare which type of mode you want the driver to run on
 
 Line 16
-```HMD.MotorSelect(0x0A); //This selects the type of motor that you are using. specific to the type of ERM that I used
+```
+HMD.MotorSelect(0x0A); //This selects the type of motor that you are using. specific to the type of ERM that I used
 ```
    
    -This indicates the motor that you will be using. It can be found through the calibration mode.
