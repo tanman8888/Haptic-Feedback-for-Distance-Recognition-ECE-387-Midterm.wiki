@@ -5,7 +5,8 @@ you know what is going on with the code. There is also some documentation that w
 
 First, you will need to solder some pins to the chip. You will need solder wick and a solder gun for this. Simply heat both the chip and the pin for a short period of time and then place the solder wick on it. Pull away after making contact with the wick. It will fall naturally into place if you don't try to push it around. So pull away after the wick melts.
 I found a simple video to help with this task.
-![](https://www.youtube.com/watch?v=VF_srak6imo)
+
+Link: https://www.youtube.com/watch?v=VF_srak6imo
 
 Second, you will need to download the DRV2605L library for your micro-controller. I've written some simple notes on breakdown of the functions on the code page if you aren't going to be using an Arduino.
 
