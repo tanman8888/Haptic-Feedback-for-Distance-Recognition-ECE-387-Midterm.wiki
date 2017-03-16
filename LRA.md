@@ -2,6 +2,10 @@
 
 Linear resonant actuators (LRAs) are these cool little vibration motors that can be incorporated into an unimaginable amount of projects, yet they are very basic. These motors simply consist of a mass that is attached to a spring. As  a varying current flows through the spring, the mass will move up and down. This creates a sensation of vibration to the user. 
 
+If you are interested in finding out more about this actuator, then the data sheet is provided below.
+
+Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Documentation/lra%20motor.pdf
+
 When I was doing my research on what type of motors to use, there wasn't any negative feedback provided, so I thought that they would be rather easy to work with. However, this wasn't the case. The motor itself is very well built and compact, but the problems arise with the connecting wires. The wires have such a small gauge, that it makes it hard to work with them reliably.
 
 1) You can't simply push the wires into a breadboard, because they will fall out as the motor vibrates. 
