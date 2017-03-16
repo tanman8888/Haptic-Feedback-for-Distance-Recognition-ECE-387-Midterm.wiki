@@ -5,6 +5,8 @@ Link to video demonstration: https://www.youtube.com/watch?v=a7YQQZ8JqlI&feature
 If you would like to work with PWM, then this is the mode that you want to work in. This mode 
 makes it easy to vary the intensity of the vibrations, if you understand what is going on.
 
+![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/PWM.png)
+
 Example code I worked off of: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-PWM-Example
 
 **I have provided some basic notes to help with understanding the call functions:** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
