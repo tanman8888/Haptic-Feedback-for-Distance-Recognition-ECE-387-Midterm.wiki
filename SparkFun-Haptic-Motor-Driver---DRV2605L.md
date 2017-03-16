@@ -1,3 +1,4 @@
+![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/DRV2605L.jpg)
 
 This haptic driver offers 8 different modes that it can run on:
 
