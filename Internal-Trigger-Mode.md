@@ -9,6 +9,7 @@ If you want to work purely with the waveforms that are pre-loaded on the haptic 
 My code can be found at: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/myProject/interTriggerMode
 
 **Code Breakdown**
+
 ** I have provided some basic notes to help with understanding the call functions in the link below:**
 
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
@@ -101,7 +102,7 @@ if(distance<=15&&distance>10){
      distance. HMD.Waveform(waveform, sequence) will line up the waveform that you 
      desire and the sequence at which it will drive. Page 60 on the data sheet 
      provides a table of the different waveforms and what they feel like. I have 
-     provided this link at the bottom of the page. I found that braking and over driving
+     provided this link towards the top of the page. I found that braking and over driving
      motor with the .stop() and .go() functions wiht just the right amount of delay will
      make the haptics more recognizable to the user. The stop call in each if statement
      could be ommited from the code, but the haptics will be less recognizable.
@@ -122,6 +123,5 @@ Lines 48-56
    -This was used to print to the serial port the distances that are measured and 
     whether or not the motor should be driving.
 
+Link to video demonstration: https://www.youtube.com/watch?v=tvPiTj8DIzg&feature=youtu.be
 
-
-Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
