@@ -20,7 +20,9 @@ If you are planning on on usong an Arduino, then it is very simple to get the li
 ![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/Library%20search.PNG)
 
 Third, you will need to figure out what type of motor you will be using. This driver is compatable with both LRAs and ERMs. I decided to go with an LRA because of their compact size. You have to specify in your code what type of motor you are using because they operate differently. 
- 
+
+After that, it simply comes down to wiring it up and coding
+
 This haptic driver offers 8 different modes that it can run on:
 
 1) 0x00: get out of standby and use internal trigger (using GO command)
@@ -38,8 +40,8 @@ This haptic driver offers 8 different modes that it can run on:
 
 3) 0x02: get out of standby + External Trigger (level triggered)
 
-       -This is similar to the previous mode, except this is level trigger, which means that it is trigger when the bit is
-        high and not simply when it rises or falls.
+      -This is similar to the previous mode, except this is level trigger, which means that it is trigger when the bit is
+       high and not simply when it rises or falls.
 
 4) 0x03: get out of standby + PWM input and analog output
 
