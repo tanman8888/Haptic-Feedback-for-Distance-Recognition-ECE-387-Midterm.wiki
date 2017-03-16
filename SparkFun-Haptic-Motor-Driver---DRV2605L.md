@@ -71,6 +71,8 @@ This haptic driver offers 8 different modes that it can run on:
 
       -This figures out the value that you should use for the motor select.
 
+**Please note that when you switch between modes, you will need to unplug your power supply to the driver. You could also run the auto calibration mode, but it's faster to disconnect the power. This is needed because the mass in the motor may get stuck in a certain position with the new current if it doesn't return to it's resting state. This may only be a problem with LRA, since I haven't worked with ERM.**
+
 I would suggest that you look at the data sheet, that was provided by Texas Instrument, to understand what each of these functions do in more detail, if you are interested in it's capabilities.
 
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Documentation/drv2605l.pdf
