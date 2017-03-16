@@ -15,7 +15,7 @@ Example code that was used for the beginning stages:
 
   Ultrasonic: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-     Base/HC-SR04-Ultrasonic-Sensor-Example
 
-  PWM mode: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-PWM-Example
+  PWM mode: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/CodeBase/Sparkfun-PWM-Example
 
   LCD: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/LCD
 
