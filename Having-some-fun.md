@@ -1,3 +1,5 @@
+
+
 This is simply integrating multiple components the make the project more of an actual embedded system.
 Once I understood how to work with both the haptic driver and also the ultrasonic sensor, it was 
 apparent that it would be easy to beef the project up. It may seem like a lot, but the biggest 
