@@ -3,18 +3,22 @@
 I decided to use this particular haptic driver because it offered a lot of cool features that are easy to work with, once
 you know what is going on with the code. There is also some documentation that was offered through the vendor that was slightly helpful. The examples that are given really don't provide enough detail as to what is going on and how to work with it. They are really only applicable to their proposed project. Figuring out how to correctly set up the driver for a specific use had became a struggle because there wasn't any detailed explanations of how it works. Therefore, I hope to debunk this through this wiki.
 
-First you will need to download the DRV2605L library for your micro-controller. I've written some simple notes on breakdown of the functions on the code page if you aren't going to be using an Arduino.
+First, you will need to solder some pins to the chip. You will need solder wick and a solder gun for this. Simply heat both the chip and the pin for a short period of time and then place the solder wick on it. Pull away after making contact with the wick. It will fall naturally into place if you don't try to push it around. So pull away after the wick melts.
+I found a simple video to help with this task.
+![](https://www.youtube.com/watch?v=VF_srak6imo)
+
+Second, you will need to download the DRV2605L library for your micro-controller. I've written some simple notes on breakdown of the functions on the code page if you aren't going to be using an Arduino.
 
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
 
 If you are planning on on usong an Arduino, then it is very simple to get the library.
 
 1) Sketch -> Include Library -> Manage Libraries
-![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/Library%20search.PNG)
+
 2) In the search box, search for the DRV2605L and install the library shown below that says installed.
+![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/Library%20search.PNG)
 
-
-Second you will need to figure out what type of motor you will be using. This driver is compatable with both LRAs and ERMs. I decided to go with an LRA because of their compact size. You have to specify in your code what type of motor you are using because they operate differently. 
+Third, you will need to figure out what type of motor you will be using. This driver is compatable with both LRAs and ERMs. I decided to go with an LRA because of their compact size. You have to specify in your code what type of motor you are using because they operate differently. 
  
 This haptic driver offers 8 different modes that it can run on:
 
