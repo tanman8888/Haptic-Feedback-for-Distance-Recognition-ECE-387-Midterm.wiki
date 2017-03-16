@@ -50,11 +50,13 @@ This haptic driver offers 8 different modes that it can run on:
 5) 0x04: use Audio to Vibe
 
       -This mode takes in audio data and converts it to meaningful haptics. There are simple functions that are provided
-       in the arduino library that basically does all of the conversions.
+       in the Arduino library that basically do all of the necessary conversions conversions. I would recommend using a 
+       different micro-controller than the Arduino Uno if you plan on using this mode. 
 
 6) 0x05: use real time playback
     
-      -This
+     -This can be used to provide real time feedback. A good example of this is if you wanted to create vibrations that 
+      are very precise at braking and over driving off a button push.
 
 7) 0x06: perform a diagnostic - result stored in diagnostic bit in register 0x00
 
@@ -63,4 +65,4 @@ This haptic driver offers 8 different modes that it can run on:
 
 8) 0x07: run auto calibration.
 
-       -This calibrates the motor to ensure the best state for it to start.
+      -This figures out the value that you should use for the motor select.
