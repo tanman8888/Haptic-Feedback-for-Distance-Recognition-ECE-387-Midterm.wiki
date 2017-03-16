@@ -37,8 +37,8 @@ This haptic driver offers 8 different modes that it can run on:
 
 7) 0x06: perform a diagnostic - result stored in diagnostic bit in register 0x00
 
-       -This determines if the motor that you are using is compatible with the driver or not. 
-        This diagnostic is preformed with the data received from the back EMF smart loop architecture.
+      -This determines if the motor that you are using is compatible with the driver or not. 
+       This diagnostic is preformed with the data received from the back EMF smart loop architecture.
 
 8) 0x07: run auto calibration.
 
