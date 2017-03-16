@@ -1,4 +1,4 @@
-
+![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/having%20some%20fun.png)
 
 This is simply integrating multiple components the make the project more of an actual embedded system.
 Once I understood how to work with both the haptic driver and also the ultrasonic sensor, it was 
@@ -10,4 +10,16 @@ but I'm sure that I haven't exhausted all of the possibilities), so I never mess
 ultrasonic sensor to behave the way that I wanted. I also found difficulties with the delays in the system that
 I was using. You have to have a delay of at least 1 ms for the ultrasonic sensor to operate correctly, but this 
 delay mad the LCD operate unexpectedly. There were also issues with the lcd.clear() function that I will explain later on.
+
+Example code that was used for the beginning stages:
+
+  Ultrasonic: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-     Base/HC-SR04-Ultrasonic-Sensor-Example
+
+  PWM mode: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-PWM-Example
+
+  LCD: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/LCD
+
+**My code:** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/myProject/havingSomeFun
+
+
 
