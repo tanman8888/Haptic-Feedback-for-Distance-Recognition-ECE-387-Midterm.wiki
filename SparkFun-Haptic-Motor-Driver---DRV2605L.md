@@ -38,14 +38,16 @@ This haptic driver offers 8 different modes that it can run on:
 
 3) 0x02: get out of standby + External Trigger (level triggered)
 
-       -This
+       -This is similar to the previous mode, except this is level trigger, which means that it is trigger when the bit is
+        high and not simply when it rises or falls.
 
 4) 0x03: get out of standby + PWM input and analog output
 
       -This is the mode that is used to drive the haptic motor with PWM. PWM stands for pulse width modulation and it is a
        great way to create strong waveforms. You basically have an analog intensity pin as the enable and a digital pin 
        for the trigger. Varying combinations of delays and different analog values can allow you to create your own
-       waveforms. These tend to be much stronger than the 0x01 and 0x02 modes.
+       waveforms. These tend to be much stronger than the 0x01 and 0x02 modes. The lower the value you write to the PWM 
+       output, the harder it will vibrate. To make it stop, simply write a value of 255.
 
 5) 0x04: use Audio to Vibe
 
@@ -66,3 +68,7 @@ This haptic driver offers 8 different modes that it can run on:
 8) 0x07: run auto calibration.
 
       -This figures out the value that you should use for the motor select.
+
+I would suggest that you look at the data sheet, that was provided by Texas Instrument, to understand what each of these functions do in more detail, if you are interested in it's capabilities.
+
+Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Documentation/drv2605l.pdf
