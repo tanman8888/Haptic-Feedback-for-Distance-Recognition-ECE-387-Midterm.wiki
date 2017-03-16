@@ -2,7 +2,7 @@
 
 I chose to use the HC-SR04 because of how easy the libraries are to use. It's very straight forward to use and adds an element of environmental awareness to a project. It runs on 5 V and only requires two input pins on the Arduino. This sensor simply puts out an utrasonic frequency at rapid intervals and if the signal hits an object, then it will bounce back and the time will be recorded. The distance can then be calculate with the formula:
 
-                                           Distance=(time*speed of light)/2
+                                      Distance=(time*speed of light)/2
 
 This formula provides the distance in centimeters. The function Ultrasonic.distanceRead() will actually perform this calculation. I have provided a link below for the data sheet, if you are more interested in how it works.
 
