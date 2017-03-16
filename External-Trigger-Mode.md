@@ -37,7 +37,7 @@ SFE_HMD_DRV2605L HMD;    //This must be included for it to work
 Line 16
 ```
 HMD.Mode(0x01); //external trigger mode 
-``
+```
 
    -This specifies the type of mode that you are working in
 
