@@ -130,4 +130,6 @@ Lines 48-56
 
 The braking and overdriving combinations makes it seem like you are accessing a different wavefrom, but you are only changing the intervals at which it drives. So it is the same waveform that drives at varying rates to make it more noticeable.
 
+**Please note that both the enable and in pins are connected to VCC. If you read the data sheet carefully, it states that for this mode, you need to ground the in pin. However, when I did this, the motor wouldn't drive. This is why i connect it to VCC.**
+
 I created a revision of this script to provide more meaningful feedback:https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/myProject/revisionsToInternalTriggerMode
