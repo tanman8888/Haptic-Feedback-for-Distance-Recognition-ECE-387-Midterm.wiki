@@ -1,1 +1,44 @@
-.
+
+This haptic driver offers 8 different modes that it can run on:
+
+1) 0x00: get out of standby and use internal trigger (using GO command)
+
+     -This is simply using the functions that are provided by Arduino library. You can access different waveforms and
+      initiate them in different orders. I'll demonstrate methods to alter the predefined waveforms later on. 
+
+2) 0x01: get out of standby + use External Trigger (edge triggered)
+
+     -This can be used to make your own waveforms, or you can still use theirs. The difference between this and the
+      previous mode, is that you control when the motor drives more precisely. This is how you can create specific 
+      vibration patterns of your own. You are able to use their waveforms in this mode as well. Please note that the
+      enable pin needs to be connected to the VCC and the trigger pin needs to be connected to your Arduino's output
+      pin.
+
+3) 0x02: get out of standby + External Trigger (level triggered)
+
+       -This
+
+4) 0x03: get out of standby + PWM input and analog output
+
+      -This is the mode that is used to drive the haptic motor with PWM. PWM stands for pulse width modulation and it is a
+       great way to create strong waveforms. You basically have an analog intensity pin as the enable and a digital pin 
+       for the trigger. Varying combinations of delays and different analog values can allow you to create your own
+       waveforms. These tend to be much stronger than the 0x01 and 0x02 modes.
+
+5) 0x04: use Audio to Vibe
+
+      -This mode takes in audio data and converts it to meaningful haptics. There are simple functions that are provided
+       in the arduino library that basically does all of the conversions.
+
+6) 0x05: use real time playback
+    
+      -This
+
+7) 0x06: perform a diagnostic - result stored in diagnostic bit in register 0x00
+
+       -This determines if the motor that you are using is compatible with the driver or not. This diagnostic is preformed
+        with the data received from the back EMF smart loop architecture.
+
+8) 0x07: run auto calibration.
+
+       -This calibrates the motor to ensure the best state for it to start.
