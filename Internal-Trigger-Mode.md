@@ -128,4 +128,6 @@ Lines 48-56
    -This was used to print to the serial port the distances that are measured and 
     whether or not the motor should be driving.
 
+The braking and overdriving combinations makes it seem like you are accessing a different wavefrom, but you are only changing the intervals at which it drives. So it is the same waveform that drives at varying rates to make it more noticeable.
+
 I created a revision of this script to provide more meaningful feedback:https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/myProject/revisionsToInternalTriggerMode
