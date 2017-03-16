@@ -8,8 +8,9 @@ First you will need to download the DRV2605L library for your micro-controller. 
 Link: https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Code-Base/Sparkfun-Haptic-Driver-Functions
 
 If you are planning on on usong an Arduino, then it is very simple to get the library.
-1) Sketch -> Include Library -> Manage Libraries
 
+1) Sketch -> Include Library -> Manage Libraries
+![](https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/blob/master/Media/Library%20search.PNG)
 2) In the search box, search for the DRV2605L and install the library shown below that says installed.
 
 
