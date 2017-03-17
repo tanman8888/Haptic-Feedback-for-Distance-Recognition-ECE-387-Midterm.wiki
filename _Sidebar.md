@@ -1,6 +1,6 @@
 1.**Home page** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki
 
-2.**Haptic Feedback for Distance Detection!** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/Haptic-Feedback-for-Distance-Detection!
+2.**Haptic Feedback for Distance Detection!** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/Haptic-Feedback-for-Distance-Detection
 
 3.**Driver page** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/SparkFun-Haptic-Motor-Driver---DRV2605L
 
