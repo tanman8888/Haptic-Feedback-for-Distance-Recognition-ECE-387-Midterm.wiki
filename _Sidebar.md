@@ -1,4 +1,4 @@
-1. https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki
+1. 
 
 2. https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/Haptic-Feedback-for-Distance-Detection!
 
