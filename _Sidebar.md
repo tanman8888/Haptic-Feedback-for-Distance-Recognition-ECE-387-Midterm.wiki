@@ -14,7 +14,7 @@
 
 8.**PWM page** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/PWM-mode
 
-9.**HAving some fun** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/Having-some-fun
+9.**Having some fun** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/Having-some-fun
 
 10.**Issues and limitations** https://github.com/tanman8888/Haptic-Feedback-for-Distance-Recognition-ECE-387-Midterm/wiki/Issues-and-limitations
 
